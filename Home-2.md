@@ -1,0 +1,1 @@
+Wiki page for integration architectura
