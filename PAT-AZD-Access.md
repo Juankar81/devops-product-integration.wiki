@@ -1,4 +1,4 @@
-A aplicação que usa esta WebApi **através de umas client credentials faz o requisito de um token com o scope** `devops-projectmanagement`, onde para cada request este token é verificado a sua autenticidade com o Identity Server Primavera.
+If is not possible to create a token from Identity Server, we must give and Personal Access Token **PAT** from AZD to connect
 
 ![](https://github.com/Juankar81/devops-product-integration/blob/main/src/images/WF_PAT.svg)
 
