@@ -7,4 +7,4 @@ Architecture
     * [Access with Identity Token](https://github.com/Juankar81/devops-product-integration/wiki/Token-access)
     * [Access with AZD PAT](https://github.com/Juankar81/devops-product-integration/wiki/PAT-AZD-Access)
   * Output
-    * [Workflow](https://github.com/Juankar81/devops-product-integration/wiki/Output-Workflow))
+    * [Workflow](https://github.com/Juankar81/devops-product-integration/wiki/Output-Workflow)
