@@ -1,4 +1,5 @@
-A aplicação que usa esta WebApi **através de umas client credentials faz o requisito de um token com o scope** `devops-projectmanagement`, onde para cada request este token é verificado a sua autenticidade com o Identity Server Primavera.
+Some applications will be able to connect with a token across Identity Server.
+The application that uses this WebApi **through the credentials of a client as a requirement of a token with scope** `devops-projectmanagement`, for each request of this token is verified with its authenticity with Primavera Identity Server.
 
 ![](https://github.com/Juankar81/devops-product-integration/blob/main/src/images/WF_Token.svg)
 
