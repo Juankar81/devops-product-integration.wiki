@@ -1,4 +1,4 @@
-If is not possible to create a token from Identity Server, we must give and Personal Access Token **PAT** from AZD to connect
+If is not possible to create a token from Identity Server, we must create a Personal Access Token **PAT** from AZD to connect
 
 ![](https://github.com/Juankar81/devops-product-integration/blob/main/src/images/WF_PAT.svg)
 
