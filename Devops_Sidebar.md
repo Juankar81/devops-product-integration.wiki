@@ -1,0 +1,8 @@
+Architecture
+  * First steps
+    * [home](https://github.com/Juankar81/devops-product-integration/wiki)
+    * [workflow](https://github.com/Juankar81/devops-product-integration/wiki/Architecture)
+  * Security
+    * [identity server](https://github.com/Juankar81/devops-product-integration/wiki/Identity-Server)
+    * [Access with Identity Token](https://github.com/Juankar81/devops-product-integration/wiki/Token-access)
+    * [Access with AZD PAT](https://github.com/Juankar81/devops-product-integration/wiki/PAT-AZD-Access)
